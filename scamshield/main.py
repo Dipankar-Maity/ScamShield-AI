@@ -1,4 +1,4 @@
-"""FastAPI web server. Does not log or store scanned messages by design"""
+"""FastAPI web server. Does not log or store scanned messages by design."""
 from __future__ import annotations
 
 import io
